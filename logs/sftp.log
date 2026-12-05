@@ -1,0 +1,56 @@
+Sep 29 22:17:22 10.71.56.0 a1086838 Connection from 10.71.56.0 port 54678 on 82.165.90.168 port 22 rdomain ""
+Sep 29 22:17:22 10.71.56.0 a1086838 Accepted password for a1086838 from 10.71.56.0 port 54678 ssh2
+Sep 29 22:17:23 10.71.56.0 a1086838 Starting session: subsystem 'sftp' for a1086838 from 10.71.56.0 port 54678 id 0
+Sep 29 22:17:23 10.71.56.0 a1086838 session opened for local user a1086838 from [10.71.56.0]
+Sep 29 22:18:57 10.71.56.0 a1086838 open "/logs/traffic.db" flags READ mode 0666
+Sep 29 22:18:57 10.71.56.0 a1086838 close "/logs/traffic.db" bytes read 12288 written 0
+Sep 29 22:18:57 10.71.56.0 a1086838 [10.71.56.0|get|0|12288|0|0|0|2f6c6f67732f747261666669632e6462|]
+Sep 29 22:18:57 10.71.56.0 a1086838 open "/logs/sftp.log.36.gz" flags READ mode 0666
+Sep 29 22:18:57 10.71.56.0 a1086838 close "/logs/sftp.log.36.gz" bytes read 649 written 0
+Sep 29 22:18:57 10.71.56.0 a1086838 [10.71.56.0|get|0|649|0|0|0|2f6c6f67732f736674702e6c6f672e33362e677a|]
+Sep 29 22:18:57 10.71.56.0 a1086838 open "/logs/sftp.log.37.gz" flags READ mode 0666
+Sep 29 22:18:57 10.71.56.0 a1086838 close "/logs/sftp.log.37.gz" bytes read 2055 written 0
+Sep 29 22:18:57 10.71.56.0 a1086838 [10.71.56.0|get|0|2055|0|0|0|2f6c6f67732f736674702e6c6f672e33372e677a|]
+Sep 29 22:18:57 10.71.56.0 a1086838 open "/logs/access.log.36.gz" flags READ mode 0666
+Sep 29 22:18:57 10.71.56.0 a1086838 close "/logs/access.log.36.gz" bytes read 3435 written 0
+Sep 29 22:18:57 10.71.56.0 a1086838 [10.71.56.0|get|0|3435|0|0|0|2f6c6f67732f6163636573732e6c6f672e33362e677a|]
+Sep 29 22:18:57 10.71.56.0 a1086838 open "/logs/sftp.log.38.gz" flags READ mode 0666
+Sep 29 22:18:57 10.71.56.0 a1086838 close "/logs/sftp.log.38.gz" bytes read 547 written 0
+Sep 29 22:18:57 10.71.56.0 a1086838 [10.71.56.0|get|0|547|0|0|0|2f6c6f67732f736674702e6c6f672e33382e677a|]
+Sep 29 22:18:57 10.71.56.0 a1086838 open "/logs/access.log.37.gz" flags READ mode 0666
+Sep 29 22:18:57 10.71.56.0 a1086838 close "/logs/access.log.37.gz" bytes read 10162 written 0
+Sep 29 22:18:57 10.71.56.0 a1086838 [10.71.56.0|get|0|10162|0|0|0|2f6c6f67732f6163636573732e6c6f672e33372e677a|]
+Sep 29 22:18:57 10.71.56.0 a1086838 open "/logs/access.log.39.1.gz" flags READ mode 0666
+Sep 29 22:18:57 10.71.56.0 a1086838 close "/logs/access.log.39.1.gz" bytes read 1207 written 0
+Sep 29 22:18:57 10.71.56.0 a1086838 [10.71.56.0|get|0|1207|0|0|0|2f6c6f67732f6163636573732e6c6f672e33392e312e677a|]
+Sep 29 22:18:57 10.71.56.0 a1086838 open "/logs/access.log.39.2.gz" flags READ mode 0666
+Sep 29 22:18:57 10.71.56.0 a1086838 close "/logs/access.log.39.2.gz" bytes read 1353 written 0
+Sep 29 22:18:57 10.71.56.0 a1086838 [10.71.56.0|get|0|1353|0|0|0|2f6c6f67732f6163636573732e6c6f672e33392e322e677a|]
+Sep 29 22:18:57 10.71.56.0 a1086838 open "/logs/access.log.39.3.gz" flags READ mode 0666
+Sep 29 22:18:57 10.71.56.0 a1086838 close "/logs/access.log.39.3.gz" bytes read 2802 written 0
+Sep 29 22:18:57 10.71.56.0 a1086838 [10.71.56.0|get|0|2802|0|0|0|2f6c6f67732f6163636573732e6c6f672e33392e332e677a|]
+Sep 29 22:18:57 10.71.56.0 a1086838 open "/logs/access.log.39.4.gz" flags READ mode 0666
+Sep 29 22:18:58 10.71.56.0 a1086838 close "/logs/access.log.39.4.gz" bytes read 1317 written 0
+Sep 29 22:18:58 10.71.56.0 a1086838 [10.71.56.0|get|1|1317|0|0|0|2f6c6f67732f6163636573732e6c6f672e33392e342e677a|]
+Sep 29 22:18:58 10.71.56.0 a1086838 open "/logs/access.log.39.5.gz" flags READ mode 0666
+Sep 29 22:18:58 10.71.56.0 a1086838 close "/logs/access.log.39.5.gz" bytes read 1293 written 0
+Sep 29 22:18:58 10.71.56.0 a1086838 [10.71.56.0|get|0|1293|0|0|0|2f6c6f67732f6163636573732e6c6f672e33392e352e677a|]
+Sep 29 22:18:58 10.71.56.0 a1086838 open "/logs/access.log.39.6.gz" flags READ mode 0666
+Sep 29 22:18:58 10.71.56.0 a1086838 close "/logs/access.log.39.6.gz" bytes read 678 written 0
+Sep 29 22:18:58 10.71.56.0 a1086838 [10.71.56.0|get|0|678|0|0|0|2f6c6f67732f6163636573732e6c6f672e33392e362e677a|]
+Sep 29 22:18:58 10.71.56.0 a1086838 open "/logs/access.log.39.7.gz" flags READ mode 0666
+Sep 29 22:18:58 10.71.56.0 a1086838 close "/logs/access.log.39.7.gz" bytes read 1480 written 0
+Sep 29 22:18:58 10.71.56.0 a1086838 [10.71.56.0|get|0|1480|0|0|0|2f6c6f67732f6163636573732e6c6f672e33392e372e677a|]
+Sep 29 22:18:58 10.71.56.0 a1086838 open "/logs/sftp.log.39.gz" flags READ mode 0666
+Sep 29 22:18:58 10.71.56.0 a1086838 close "/logs/sftp.log.39.gz" bytes read 1227 written 0
+Sep 29 22:18:58 10.71.56.0 a1086838 [10.71.56.0|get|0|1227|0|0|0|2f6c6f67732f736674702e6c6f672e33392e677a|]
+Sep 29 22:18:58 10.71.56.0 a1086838 open "/logs/access.log.38.gz" flags READ mode 0666
+Sep 29 22:18:58 10.71.56.0 a1086838 close "/logs/access.log.38.gz" bytes read 5729 written 0
+Sep 29 22:18:58 10.71.56.0 a1086838 [10.71.56.0|get|0|5729|0|0|0|2f6c6f67732f6163636573732e6c6f672e33382e677a|]
+Sep 29 22:18:58 10.71.56.0 a1086838 open "/logs/access.log.40.1" flags READ mode 0666
+Sep 29 22:18:58 10.71.56.0 a1086838 close "/logs/access.log.40.1" bytes read 20051 written 0
+Sep 29 22:18:58 10.71.56.0 a1086838 [10.71.56.0|get|0|20051|0|0|0|2f6c6f67732f6163636573732e6c6f672e34302e31|]
+Sep 29 22:18:58 10.71.56.0 a1086838 open "/logs/access.log.current" flags READ mode 0666
+Sep 29 22:18:58 10.71.56.0 a1086838 close "/logs/access.log.current" bytes read 20051 written 0
+Sep 29 22:18:58 10.71.56.0 a1086838 [10.71.56.0|get|0|20051|0|0|0|2f6c6f67732f6163636573732e6c6f672e63757272656e74|]
+Sep 29 22:18:58 10.71.56.0 a1086838 open "/logs/sftp.log" flags READ mode 0666

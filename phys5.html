@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+<head>
+    <!-- Google tag (gtag.js) --> 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7BK1EZ4CP9"></script> 
+    <script> 
+        window.dataLayer = window.dataLayer || []; 
+        function gtag(){dataLayer.push(arguments);} 
+
+        gtag('js', new Date()); gtag('config', 'G-7BK1EZ4CP9'); 
+    </script>
+
+    <link rel="stylesheet" type="text/css" href="format.css">
+</head>
+
+<body>
+<!--NAV BAR ------------------------------------------------------------>    
+    <div id="navbar-placeholder"></div>
+<!-------------------------------------------------------------->    
+    
+    <!-- Gap -->  
+    <div class="gap"></div>
+    <!--  -->  
+
+    <!-- MAIN CONTENT --> 
+    <div class="main_content1">
+        <center><b>Input Sensors we can use with the Pico</b></center><p>
+        We can pair up the Pico with a wide range of sensors.<br>
+        This allows it it to read the environment and respond.
+        <p>
+        <H4>Distance and Movement Sensors</H4>
+            <ul>
+                <li><a href = "guides/Pico 4.1 UltraSonic SR01 v4.pdf" target = _blank>Introduction to the HC SR01v2 UltraSonic Sensor</a>
+                <li><a href = "guides/Pico 4.2 Break beam intro v5.pdf" target = _blank>Introduction to the Infra Red Breakbeam sensor</a>
+                <li><a href = "guides/Pico 4.3 PIR sensor v7.pdf" target = _blank>Introduction to Passive InfraRed (PIR) sensors</a>
+            </ul>
+                
+        <H4>Electrical Sensors</H4>
+            <ul>
+                <li>
+                <li>
+            </ul>
+
+        <H4>Environment Sensors</H4>
+            <ul>
+                <li>
+                <li>
+            </ul>
+    </div>
+
+    <div class="main_content1">
+        <img src = "phys/phys5/sq_ban_motSens.jpg">
+        
+    </div>
+    <P>
+  
+
+    <!--  --> 
+
+    <!-- Gap -->  
+    <div class="gap"></div>
+    <!--  --> 
+
+    <!-- footer -->         
+    <div class="footer">            
+    &#169 Python Ninja. Not to be disributed without consent. E Mail: info@pythonninja.co.uk   
+    </div> 
+    <!--  --> 
+
+ 
+    <!--Javascript for navbar placeholder  -->  
+    <script>
+    function loadHTML(id, url) {
+        fetch(url)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(id).innerHTML = data;
+        })
+        .catch(err => console.error('Error loading ' + url + ':', err));
+    }
+    loadHTML('navbar-placeholder', 'navbar.html');
+    
+    </script>
+
+    </body>
+</html>

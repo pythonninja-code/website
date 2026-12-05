@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+    <head><link rel="stylesheet" type="text/css" href="format.css">
+    </head>
+
+    <body>
+    <!--NAV BAR ------------------------------------------------------------>    
+    <div id="navbar-placeholder"></div>
+    <!-------------------------------------------------------------->  
+
+    <!-- Gap -->  
+    <div class="gap"></div>
+    <!--  -->  
+
+    <!-- MAIN CONTENT --> 
+    <div class="main_content1">
+        <center><b>GCSE: Computer Science in the News</b></center>
+        <p>
+        Reading news articles related to computer science is a great way to embed key terms.<br>
+        It also allows you to cite examples in ethical and environment related questions, which helps you achieve maximum marks!<p>
+
+        <ul>
+            <li><a href = "https://www.bbc.co.uk/news/articles/cp8zdrenm1zo" target = _blank>Google does not have to sell its Chrome Browser</a>
+            <li><a href = "https://techcrunch.com/2020/07/29/zuckerberg-unconvincingly-feigns-ignorance-of-data-sucking-vpn-scandal/" target = _blank>The OVNO story - when Facebook sold a security app (and used it to snoop)</a>
+            <li><a href = "https://www.theguardian.com/technology/2020/jan/21/amazon-boss-jeff-bezoss-phone-hacked-by-saudi-crown-prince" target = _blank>The Pegasus phone spying app</a>
+            <li><a href = "https://www.youtube.com/watch?v=vG7CvbccdVM&t=27s" target = _blank>The Daily Show talks about Cambridge Analytica and Big Data</a>
+            <li><a href = "https://youtu.be/_zfN9wnPvU0?si=Gf2Aovv5tcoe56Hn&t=9" target = _blank>Is AI slop ruining the web</a>
+            <li><a href = "https://youtu.be/wqh_40hyGYw?si=kXNhP6pZ9WwiFxiJ" target = _blank>The end of Windows 10 is a Right to Repair issue</a>
+            <li><a href = "https://www.bbc.co.uk/programmes/m002hb9c" target = _blank>How prepared is the UK for Cyber Threats (BBC Briefing Room podcast)</a>
+            <li><a href = "" target = _blank></a>
+        </ul>
+
+    </div>
+    <div class="main_content1"><img src = ""></div>
+    
+    <!--  --> 
+
+    <!-- Gap -->  
+    <div class="gap"></div>
+    <!--  --> 
+
+    <!-- footer -->         
+    <div class="footer">            
+    &#169 Python Ninja. Not to be disributed without consent. E Mail: info@pythonninja.co.uk   
+    </div> 
+    <!--  -->  
+
+
+<!--Javascript for navbar placeholder  -->  
+    <script>
+    function loadHTML(id, url) {
+        fetch(url)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(id).innerHTML = data;
+        })
+        .catch(err => console.error('Error loading ' + url + ':', err));
+    }
+    loadHTML('navbar-placeholder', 'navbar.html');
+    
+    </script>
+
+    </body>
+</html>
+

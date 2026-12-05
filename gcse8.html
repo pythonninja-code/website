@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head><link rel="stylesheet" type="text/css" href="format.css">
+    </head>
+
+    <body>
+    <!--NAV BAR ------------------------------------------------------------>    
+    <div id="navbar-placeholder"></div>
+    <!-------------------------------------------------------------->  
+
+    <!-- Gap -->  
+    <div class="gap"></div>
+    <!--  -->  
+
+    <!-- MAIN CONTENT --> 
+    <div class="main_content1">
+        <center><b>GCSE: SLR 6: Ethics and the Environment</b></center>
+        <p>
+        More information to follow shortly.
+    </div>
+    <div class="main_content1"><img src = ""></div>
+    
+    <!--  --> 
+
+    <!-- Gap -->  
+    <div class="gap"></div>
+    <!--  --> 
+
+    <!-- footer -->         
+    <div class="footer">            
+    &#169 Python Ninja. Not to be disributed without consent. E Mail: info@pythonninja.co.uk   
+    </div> 
+    <!--  -->  
+
+
+<!--Javascript for navbar placeholder  -->  
+    <script>
+    function loadHTML(id, url) {
+        fetch(url)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(id).innerHTML = data;
+        })
+        .catch(err => console.error('Error loading ' + url + ':', err));
+    }
+    loadHTML('navbar-placeholder', 'navbar.html');
+    
+    </script>
+
+    </body>
+</html>
+

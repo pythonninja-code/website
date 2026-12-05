@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+<head>
+    <!-- Google tag (gtag.js) --> 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7BK1EZ4CP9"></script> 
+    <script> 
+        window.dataLayer = window.dataLayer || []; 
+        function gtag(){dataLayer.push(arguments);} 
+
+        gtag('js', new Date()); gtag('config', 'G-7BK1EZ4CP9'); 
+    </script>
+
+    <link rel="stylesheet" type="text/css" href="format.css">
+</head>
+
+<body>
+<!--NAV BAR ------------------------------------------------------------>    
+    <div id="navbar-placeholder"></div>
+<!-------------------------------------------------------------->   
+    <!-- Gap -->  
+    <div class="gap"></div>
+    <!--  -->  
+
+    <!-- MAIN CONTENT --> 
+    <div class="main_content1">
+        <center><b>HEADING.</b></center><p>
+        <ul>
+            <li><a href = "guides/Pico 5.1 LCD 1602 intro-Freenove-v3.pdf" target = "_blank">i2c 1602 LCD Display Introduction (Freenove Version)</a>
+            <li><a href = "guides/Pico 5.1 LCD 1602 intro-wavshare-v7.pdf" target = "_blank">i2c 1602 LCD Display Introduction (Waveshare Version)</a>
+            <li><a href = "guides/Pico 5.2 ST7735 display screen v3.pdf" target = "_blank">1.8 inch (ST7735) TFT Display Introduction</a>
+        </ul>
+    </div>
+
+    <div class="main_content1">
+        <img src = "phys/phys6/img/i2cLCD_wirediag.png" height = 350> 
+    </div>
+
+    <p>
+    There are a wide range of LCD and TFT displays we can use to output sensor data. </font>
+        <table border = 0>
+        <tr>
+            <td valign = top align = center>
+                i2C 1602 LCD Display
+            </td>
+            <td valign = top align = center>
+                1.8 inch TFT screen                
+            </td>
+
+            <td valign = top align = center>
+                2.8 inch TFT screen  
+            </td>
+        </tr>
+        <tr>
+            <td valign = top>
+                <img src = "phys/phys6/img/i2cLCD_1.png">
+            </td>
+            <td valign = top> <img src = "phys/phys6/img/18_TFT_1.png" height = 150>                   
+            </td>
+
+            <td valign = top><img src = "phys/phys6/img/28_TFT_1.png" height = 150>
+            </td>
+        </tr>
+        </table>  
+    <p>
+        
+    <!--  --> 
+
+    <!-- Gap -->  
+    <div class="gap"></div>
+    <!--  --> 
+
+    <!-- footer -->         
+    <div class="footer">            
+    &#169 Python Ninja. Not to be disributed without consent. E Mail: info@pythonninja.co.uk   
+    </div> 
+    <!--  --> 
+
+    <!--Javascript for navbar placeholder  -->  
+    <script>
+    function loadHTML(id, url) {
+        fetch(url)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(id).innerHTML = data;
+        })
+        .catch(err => console.error('Error loading ' + url + ':', err));
+    }
+    loadHTML('navbar-placeholder', 'navbar.html');
+    
+    </script>
+
+    </body>
+</html>

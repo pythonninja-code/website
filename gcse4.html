@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+    <head><link rel="stylesheet" type="text/css" href="format.css">
+    </head>
+
+    <body>
+    <!--NAV BAR ------------------------------------------------------------>    
+    <div id="navbar-placeholder"></div>
+    <!-------------------------------------------------------------->  
+    <!-- Gap -->  
+    <div class="gap"></div>
+    <!--  -->  
+
+    <!-- MAIN CONTENT --> 
+    <div class="main_content1">
+        <center><b>GCSE: SLR 3a: Data Representation</b></center>
+        <p>
+        What you need to know - read the content clarification guide <a href = "gcse/slr3/slr3_spec_oview.pdf" target = _blank>here.</a>
+        <p>
+        
+        YouTube guides:
+        <p>
+        
+        <h3>Why do we need Hex numbers?</h3>    
+        <iframe width="186" height="105" src="https://www.youtube.com/embed/5b-lwMkvorE?si=Ix1gj4zvzfTx4FfM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h3>Hex to Denary Conversion</h3>  
+        <iframe width="186" height="105" src="https://www.youtube.com/embed/lEIV4zVTb_A?si=EhSURLYr6KFMvi2-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h3>Denary to Hex Conversion</h3>  
+        <iframe width="186" height="105" src="https://www.youtube.com/embed/n9ahN17NaCE?si=PayBjHGE1iKSOcBH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h3>Binary Left Shift to multiply</h3>  
+        <iframe width="186" height="105" src="https://www.youtube.com/embed/vmzEyxz0xJM?si=DdkjNiGiDH3PmMg5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h3>Signed vs Unsigned Binary Integers</h3>  
+        <iframe width="186" height="105" src="https://www.youtube.com/embed/fJcTjcrogak?si=c3psdFGzR2uHTMYF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h3>Twos Compliment = denary to negative binary</h3> 
+        <iframe width="186" height="105" src="https://www.youtube.com/embed/rtOfv1G5cC8?si=VsUpI85uLPUGdfpP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h3>Arithmetic shifting = divide negative binary</h3> 
+        <iframe width="186" height="105" src="https://www.youtube.com/embed/u7ErqEo-7HM?si=sJ84RbwNkoVmMZbF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+
+
+    </div>
+
+
+    <!-- right side Main Content-->
+    <div class="main_content1">
+        
+        
+
+
+
+    </div>
+    
+
+    <!-- Gap -->  
+    <div class="gap"></div>
+    <!--  --> 
+
+    <!-- footer -->         
+    <div class="footer">            
+    &#169 Python Ninja. Not to be disributed without consent. E Mail: info@pythonninja.co.uk   
+    </div> 
+    <!--  -->  
+
+<!--Javascript for navbar placeholder  -->  
+    <script>
+    function loadHTML(id, url) {
+        fetch(url)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(id).innerHTML = data;
+        })
+        .catch(err => console.error('Error loading ' + url + ':', err));
+    }
+    loadHTML('navbar-placeholder', 'navbar.html');
+    
+    </script>
+
+    </body>
+</html>
+

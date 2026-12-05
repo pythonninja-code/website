@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <!-- Google tag (gtag.js) --> 
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-7BK1EZ4CP9"></script> 
+        <script> 
+            window.dataLayer = window.dataLayer || []; 
+            function gtag(){dataLayer.push(arguments);} 
+
+            gtag('js', new Date()); gtag('config', 'G-7BK1EZ4CP9'); 
+        </script>
+    <link rel="stylesheet" type="text/css" href="format.css">
+    </head>
+
+    <body>
+    <!--NAV BAR ------------------------------------------------------------>    
+    <div id="navbar-placeholder"></div>
+    <!-------------------------------------------------------------->   
+    
+    <!-- Gap -->  
+    <div class="gap"></div>
+    
+    <!-- MAIN CONTENT --> 
+    <div class="main_content1">
+        <center><b>Home Page</b></center><p>
+        If you want to learn Python programming quickly and in a fun way, this is the place for you.
+        <p>
+        Some textbooks teach Python in a very dry way.<br>
+        My experience tells me that people learn best when they are having fun and can explore creatively.<p>
+        You could write a Text Adventure (great if you are a beginner).<br>
+        You could program a Raspberry Pico (great if you are into robotics).<br>
+
+        <ul>
+            <li>Write your own text adventure
+            <li>Build physical projects using the Raspberry Pi Pico
+            <li>Read about current projects
+            <li>Use our GCSE revision resources
+            <li>Use the quick reference library (great for quick reminders)
+            <li>Download the right software for use at home and on a range of devices
+        </ul>
+
+        The software section includes tips on free, reputable software you can use to code 
+        whether you are working on a Microsoft PC,a Mac, a Chromebook or tablet.
+    </div>
+
+    <!-- NOTICEBOARD --> 
+    <div class="main_content1"><img src = "img/home/home_notices5.png"></div>
+    
+    <!--  --> 
+
+    <!-- Gap -->  
+    <div class="gap"></div>
+    <!--  --> 
+
+    <!-- footer -->         
+    <div class="footer">            
+    &#169 Python Ninja. Not to be disributed without consent. E Mail: info@pythonninja.co.uk   
+    </div> 
+
+    <!--Javascript for navbar placeholder  -->  
+    <script>
+    function loadHTML(id, url) {
+        fetch(url)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(id).innerHTML = data;
+        })
+        .catch(err => console.error('Error loading ' + url + ':', err));
+    }
+    loadHTML('navbar-placeholder', 'navbar.html');
+    
+    </script>
+
+    </body>
+</html>

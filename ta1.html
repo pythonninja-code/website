@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <!-- Google tag (gtag.js) --> 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7BK1EZ4CP9"></script> 
+    <script> 
+        window.dataLayer = window.dataLayer || []; 
+        function gtag(){dataLayer.push(arguments);} 
+
+        gtag('js', new Date()); gtag('config', 'G-7BK1EZ4CP9'); 
+    </script>
+
+    <link rel="stylesheet" type="text/css" href="format.css">
+</head>
+
+<body>
+<!--NAV BAR ------------------------------------------------------------>    
+    <div id="navbar-placeholder"></div>
+<!-------------------------------------------------------------->   
+ 
+    
+    <!-- Gap -->  
+    <div class="gap"></div>
+    <!--  -->  
+
+    <!-- MAIN CONTENT --> 
+    <div class="main_content1">
+        <center><b>Introduction to your Text Adventure</b></center><p>
+        Writing a text adventure is a great way to learn Python.<br>
+        In the style of a flick book we will design a game where the user makes choices. If they choose wisely they may live to fight another day. <br>
+        However, if they make the wrong decision they may come to a gruesome end!<br>
+        How gruesome is for you to decide. <p>
+
+        Programming a 'text adventure' game allows you to use a range of programming techniques alongside your imagination.<br>
+        We will not worry about graphics for now (althout we can use ASCII art).<br> 
+        But do not worry. This is going to be a fun game for you and your friends to play.<p>
+        You can start fairly simple, coding IF statements, but will grow quickly to use more complex programming techniques<br>
+        such as the random module, lists and functions.<br>
+    </div>
+    <div class="main_content1">
+        <img src = textadv/img/castle1.jpeg width = 300>
+        <img src = textadv/img/ninja_arch_moon.jpeg width = 300>
+    </div>
+    <br>
+    <iframe width="420" height="315" src="https://youtube.com/embed/ajhnUqqfFuI">
+    </iframe>
+    <!--  --> 
+
+    <!-- Gap -->  
+    <div class="gap"></div>
+    <!--  --> 
+
+    <!-- footer -->         
+    <div class="footer">            
+    &#169 Python Ninja. Not to be disributed without consent. E Mail: info@pythonninja.co.uk   
+    </div> 
+    <!--  -->  
+
+
+    <!--Javascript for navbar placeholder  -->  
+    <script>
+    function loadHTML(id, url) {
+        fetch(url)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(id).innerHTML = data;
+        })
+        .catch(err => console.error('Error loading ' + url + ':', err));
+    }
+    loadHTML('navbar-placeholder', 'navbar.html');
+    
+    </script>
+
+    </body>
+</html>

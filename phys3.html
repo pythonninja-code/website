@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <!-- Google tag (gtag.js) --> 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7BK1EZ4CP9"></script> 
+    <script> 
+        window.dataLayer = window.dataLayer || []; 
+        function gtag(){dataLayer.push(arguments);} 
+
+        gtag('js', new Date()); gtag('config', 'G-7BK1EZ4CP9'); 
+    </script>
+
+    <link rel="stylesheet" type="text/css" href="format.css">
+</head>
+
+
+<body>
+<!--NAV BAR ------------------------------------------------------------>    
+    <div id="navbar-placeholder"></div>
+<!-------------------------------------------------------------->   
+    
+    <!-- Gap -->  
+    <div class="gap"></div>
+    <!--  -->  
+
+    <!-- MAIN CONTENT --> 
+    <div class="main_content1">
+        <center><b>Programming LED Strips</b></center><p>
+        The WS28012 LED strips are great fun and an inexpensive way to learn Python.<p>
+
+        Learn iteration with For Loops and see your code come to life.<br>
+        Build a lighting rig for your computer.<br>
+        Learn GCSE level coding concepts in a fun practical way. 
+
+        <b>Download the 'getting started' guides here:</b>
+        <ol>
+            <li><a href = "guides/Pico 2.1 Led Strips Intro v14.pdf" target = _blank>LED Strips - An Introduction </a>
+            <li><a href = "guides/Pico 2.2 Led Strip Fade+Random  v5.pdf" target = _blank>LED Strips - zooming with lists </a>
+            <li><a href = "guides/Pico 2.3 Led Strip zooming v5.pdf" target = _blank>LED Strips - using Fade and Random</a>
+        </ol>
+
+
+        
+
+
+
+    </div>
+
+       
+    <div class="main_content1">
+        <b><center>LED Strips explained:</center></b>
+        <iframe width="420" height="315" src="https://youtube.com/embed/KgBeUCLHwd4">
+        </iframe>
+    </div>
+
+    <p>
+    
+    <div class="main_content1">
+        <b><center>Using the Light Board Kit?</center></b>
+        
+        <img src = "phys/phys3/light board.png">
+        <br>
+        <a href = "guides/Pico 2.1 Light Bd guide v2.pdf" target = _blank">Click here</a> for the Light Board Quick Start Guide. 
+        <p>
+        The light board is a kit with the LED strip and button set up and ready to be coded. <br>
+        It is a quick way to start exploring the programming of LED strips. 
+        If you would like a light board, e mail info@pythonninja.co.uk.
+
+    </div>
+    <!--  --> 
+
+    <!-- Gap -->  
+    <div class="gap"></div>
+    <!--  --> 
+
+    <!-- footer -->         
+    <div class="footer">            
+    &#169 Python Ninja. Not to be disributed without consent. E Mail: info@pythonninja.co.uk   
+    </div> 
+    <!--  --> 
+
+    <!--Javascript for navbar placeholder  -->  
+    <script>
+    function loadHTML(id, url) {
+        fetch(url)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(id).innerHTML = data;
+        })
+        .catch(err => console.error('Error loading ' + url + ':', err));
+    }
+    loadHTML('navbar-placeholder', 'navbar.html');
+    
+    </script>
+
+    </body>
+</html>

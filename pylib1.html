@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <head><link rel="stylesheet" type="text/css" href="format.css">
+    </head>
+
+    <body>
+    <!--NAV BAR ------------------------------------------------------------>    
+    <div id="navbar-placeholder"></div>
+    <!-------------------------------------------------------------->          
+
+    <!-- Gap -->  
+    <div class="gap"></div>
+    <!--  -->  
+
+    <!-- MAIN CONTENT --> 
+    <div class="main_content1">
+        <center><b>Python Library 1</b></center>
+        <p>
+        These are quick reference pages reminding us of programming concepts.
+
+             
+        
+        <h3>File Handling Part 1 - Reading Text Files</h3>    
+        <iframe width="186" height="105" src="https://www.youtube.com/embed/N7nYSr9WKfE?si=C-e4RnPFlV0fA-5a" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        
+        <h3>File Handling Part 2 - Searching text files using .strip() and .split(",")</h3>    
+        <iframe width="186" height="105" src="https://www.youtube.com/embed/4GRvG4GktxE?si=TCUCx-aYcBBb7mvn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        
+
+
+
+    </div>
+    <div class="main_content1"> </div>
+    
+    <!--  --> 
+
+    <!-- Gap -->  
+    <div class="gap"></div>
+    <!--  --> 
+
+    <!-- footer -->         
+    <div class="footer">            
+    &#169 Python Ninja. Not to be disributed without consent. E Mail: info@pythonninja.co.uk   
+    </div> 
+    <!--  -->  
+
+
+<!--Javascript for navbar placeholder  -->  
+    <script>
+    function loadHTML(id, url) {
+        fetch(url)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(id).innerHTML = data;
+        })
+        .catch(err => console.error('Error loading ' + url + ':', err));
+    }
+    loadHTML('navbar-placeholder', 'navbar.html');
+    
+    </script>
+
+    </body>
+</html>
+

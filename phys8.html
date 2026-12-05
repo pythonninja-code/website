@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+<head>
+    <!-- Google tag (gtag.js) --> 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7BK1EZ4CP9"></script> 
+    <script> 
+        window.dataLayer = window.dataLayer || []; 
+        function gtag(){dataLayer.push(arguments);} 
+
+        gtag('js', new Date()); gtag('config', 'G-7BK1EZ4CP9'); 
+    </script>
+
+    <link rel="stylesheet" type="text/css" href="format.css">
+</head>
+
+<body>
+<!--NAV BAR ------------------------------------------------------------>    
+    <div id="navbar-placeholder"></div>
+<!-------------------------------------------------------------->    
+    
+    <!-- Gap -->  
+    <div class="gap"></div>
+    <!--  -->  
+
+   <!-- MAIN CONTENT --> 
+    <div class="main_content1">
+        <center><b>Relays</b></center><p>
+        Guides will be posted here soon.
+    </div>
+
+    <div class="main_content1">
+        <img src = phys/img/longboard_3butt_sm_1.jpg height = 200>
+        <img src = phys/img/robot_chassis_sm_1.jpg height = 200>
+    </div>
+    <P>
+    
+    <!--  --> 
+
+    <!-- Gap -->  
+    <div class="gap"></div>
+    <!--  --> 
+
+    <!-- footer -->         
+    <div class="footer">            
+    &#169 Python Ninja. Not to be disributed without consent. E Mail: info@pythonninja.co.uk   
+    </div> 
+    <!--  --> 
+
+    <!--Javascript for navbar placeholder  -->  
+    <script>
+    function loadHTML(id, url) {
+        fetch(url)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(id).innerHTML = data;
+        })
+        .catch(err => console.error('Error loading ' + url + ':', err));
+    }
+    loadHTML('navbar-placeholder', 'navbar.html');
+    
+    </script>
+
+    </body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+<head>
+    <!-- Google tag (gtag.js) --> 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7BK1EZ4CP9"></script> 
+    <script> 
+        window.dataLayer = window.dataLayer || []; 
+        function gtag(){dataLayer.push(arguments);} 
+
+        gtag('js', new Date()); gtag('config', 'G-7BK1EZ4CP9'); 
+    </script>
+
+    <link rel="stylesheet" type="text/css" href="format.css">
+</head>
+
+<body>
+    <!--NAV BAR ------------------------------------------------------------>    
+    <div id="navbar-placeholder"></div>
+    <!-------------------------------------------------------------->   
+
+    <!-- Gap -->  
+    <div class="gap"></div>
+    <!--  -->      
+
+    <!-- MAIN CONTENT --> 
+    <div class="main_content1">
+        We use software that is free to use and reputable.<br>
+        You can download these apps knowing they are virus and adware free<p>
+
+        <h2>VSCodeEdu website</h2> 
+        This is a good choice if you are coding from a tablet, such as your school iPad.<br>
+        It all happens in the browser so no download is required.<br>
+        Your code is saved in the cloud.<br>
+        This means you can access your work from a desktop pc, your iPad or any web connected device.<p>
+        <a href = "https://vscodeedu.com/" target = "_blank">Click here</a> for the VSCodeEdu.com website. <br>
+        Sign in using your school login.
+        <p> 
+        <h2>The Thonny App</h2> 
+        Thonny is a free app that can be downloaded onto a Microsoft PC, Mac, or Chromebook.<br>
+        There is no app available for the iPad yet. 
+        We use Thonny at GCSE, so it is good to get used to this interface if you are at this stage.<br>
+        <a href = "https://thonny.org/" target = "_blank">Click here</a> to download the Thonny app.<br>
+    </div>
+
+    <div class="main_content1"><img src = img/home/logo_med_incYT_v2.jpg></div>
+
+
+    <!--Javascript for navbar placeholder  -->  
+    <script>
+    function loadHTML(id, url) {
+        fetch(url)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(id).innerHTML = data;
+        })
+        .catch(err => console.error('Error loading ' + url + ':', err));
+    }
+    loadHTML('navbar-placeholder', 'navbar.html');
+    
+    </script>
+
+    </body>
+</html>

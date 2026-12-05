@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <!-- Google tag (gtag.js) --> 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7BK1EZ4CP9"></script> 
+    <script> 
+        window.dataLayer = window.dataLayer || []; 
+        function gtag(){dataLayer.push(arguments);} 
+
+        gtag('js', new Date()); gtag('config', 'G-7BK1EZ4CP9'); 
+    </script>
+
+    <link rel="stylesheet" type="text/css" href="format.css">
+</head>
+
+<body>
+<!--NAV BAR ------------------------------------------------------------>    
+    <div id="navbar-placeholder"></div>
+<!-------------------------------------------------------------->   
+    
+    <!-- Gap -->  
+    <div class="gap"></div>
+    <!--  -->  
+
+    <!-- MAIN CONTENT --> 
+    <div class="main_content1">
+        <center><b>Servos and Robotics</b></center><p>
+        Servos are motors that can be controlled precisely.<br>
+        Stepper motors are used for wheeled vehicles, whereas servos are used to control wing flaps or robot arms.<p>
+
+        Servos can be controlled using Pulse Width Modulation (PWM) to point in a specific direction.<p>
+        
+        Servos come in two main forms:<br>
+        <ul>
+            <li>180 degree servo
+            <li>360 degree (or continuous rotation) servo
+        </ul>
+        <hr>
+        Guides:<br>
+        <ul>
+            <li><a href= "guides/Pico 8.1 Servo (180 degree) v8.pdf" target = _blank>Introduction to 180 degree servos</a>
+            <li><a href= "guides/Pico 8.2 Servo (360 degree) v4 DRAFT.pdf" target = _blank>Introduction to 360 degree servos</a>
+        </ul>
+
+    </div>
+
+    <div class="main_content1">
+        <img src = phys/phys7/img/servo_180.jpg height = 200>
+        <img src = phys/phys7/img/servo_linear.jpg height = 200>
+    </div>
+    <P>
+    
+    <!--  --> 
+
+    <!-- Gap -->  
+    <div class="gap"></div>
+    <!--  --> 
+
+    <!-- footer -->         
+    <div class="footer">            
+    &#169 Python Ninja. Not to be disributed without consent. E Mail: info@pythonninja.co.uk   
+    </div> 
+    <!--  --> 
+
+
+    <!--Javascript for navbar placeholder  -->  
+    <script>
+    function loadHTML(id, url) {
+        fetch(url)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(id).innerHTML = data;
+        })
+        .catch(err => console.error('Error loading ' + url + ':', err));
+    }
+    loadHTML('navbar-placeholder', 'navbar.html');
+    
+    </script>
+
+    </body>
+</html>
